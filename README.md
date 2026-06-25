@@ -1,9 +1,7 @@
-### Hi there 👋 🙂
+### Hi there, nice to see you here! 👋🙂
 
 - 📫 How to reach me: digitalprobr1[at]gmail.com
-
 - Pronouns: he/him
-
 - About Me: I love building amazing software which make an impact, I share some open source projects @ [Github](https://github.com/digitalprobr).
 - Latest Delivers QRMax app [APP](https://www.qrmax.co) & Find My Device App [APP](https://www.findmydevice.io) 
 
