@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://digital.pro.br/chat">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=260&section=header&text=Hi%2C%20I%27m%20Willian%20%F0%9F%91%8B&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Founder%20of%20Digital%20Pro%20%C2%B7%20Senior-led%20WordPress%20%26%20Full-Stack%20Engineer&descSize=20&descAlignY=58">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=260&section=header&text=Hi%2C%20I%27m%20Willian%20%F0%9F%91%8B">
 </a>
 
 <a href="https://digital.pro.br/services">
