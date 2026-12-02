@@ -1,6 +1,4 @@
-<img width="1230" height="540" alt="image" src="https://github.com/user-attachments/assets/485c3d54-f56d-4174-94b7-7b8a08fa53db" />
 <div align="center">
-
 <a href="https://digital.pro.br/chat">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=260&section=header&text=Hi%2C%20I%27m%20Willian%20%F0%9F%91%8B">
 </a>
