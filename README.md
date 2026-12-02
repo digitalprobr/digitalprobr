@@ -64,12 +64,19 @@
 
 ---
 
-## 📱 Latest products
+## 📱 Some of Latest Products Delivered
 
 | Product | What it is |
 |---|---|
-| [**QRMax**](https://www.qrmax.co) | QR code app |
-| [**Find My Device**](https://www.findmydevice.io) | Device locator app |
+| [**QRMax**](https://www.qrmax.co) | Dynamic QR code and lead-capture platform (plus QRMax Scanner companion app) |
+| [**Find My Device**](https://www.findmydevice.io) | Mobile GPS device locator app |
+| [**Suco Detox**](https://www.sucodetox.net.br) | Detox and functional juice recipes web platform and mobile app |
+| [**Custom Tshirt**](https://customtshirt.me) | Print-on-demand e-commerce storefront |
+| [**Snap-on Veneers**](https://snaponveneers.xyz) | Dental veneer pre-sell and content platform |
+| **Virago Brasil** | Yamaha Virago parts catalog and service manual mobile app |
+| **Email Checker Pro** | Email verification utility mobile app |
+| **Hangman** | Multi-category word puzzle mobile game |
+| **Rain Sounds** | Layered ambient rain sleep sound mobile app |
 
 ---
 
