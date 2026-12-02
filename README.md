@@ -1,3 +1,4 @@
+<img width="1230" height="540" alt="image" src="https://github.com/user-attachments/assets/485c3d54-f56d-4174-94b7-7b8a08fa53db" />
 <div align="center">
 
 <a href="https://digital.pro.br/chat">
@@ -92,42 +93,78 @@
 
 ---
 
-## 📊 Languages I actually write
-
-<!--START_SECTION:langs-->
-<!--END_SECTION:langs-->
-
-## 🔨 Recently active projects
-
-<!--START_SECTION:repos-->
-<!--END_SECTION:repos-->
-
----
-
 ## ❓ Quick answers
 
 <details>
-<summary><b>How much does a WordPress website cost?</b></summary>
+<summary><b>How much does a project cost?</b></summary>
 <br/>
-It depends on scope, design, content, integrations and migration needs. There's no one-size-fits-all price, so I start with a strategy conversation and then provide a project-specific scope and estimate.
+Pricing depends on technical scope, custom architecture, third-party integrations, data or platform migrations, and timeline—whether you need a WordPress platform, custom plugin or theme, web application, mobile app, API, or workflow automation. Because templates and rigid packages rarely fit real operational requirements, I scope every project after a focused discovery call and provide a clear, itemized proposal before work begins.
 </details>
 
 <details>
-<summary><b>Do you build headless WordPress?</b></summary>
+<summary><b>What services do you offer beyond WordPress development?</b></summary>
 <br/>
-Yes, when it's the right fit. I build decoupled front ends with WordPress as the content platform, and traditional custom themes too, and I'll help you understand the tradeoffs.
+While custom WordPress themes, plugins, and platforms are a core specialty, I also build custom web applications, mobile apps, backend APIs, third-party system integrations, and automated workflows, alongside infrastructure setup and ongoing technical support. I help you choose the right stack based on real product requirements rather than forcing one tool onto every problem.
 </details>
 
 <details>
-<summary><b>Can you migrate us to WordPress?</b></summary>
+<summary><b>Do you build custom WordPress themes and plugins—or headless setups?</b></summary>
 <br/>
-Yes. I plan content migration, URL mapping, redirects and testing to protect your search visibility and reduce disruption.
+Both, when they fit the use case. I build clean, custom WordPress themes and bespoke plugins (including custom endpoints, business logic, and editor tooling) as well as decoupled/headless front ends when a separate application layer makes sense. You get practical guidance on performance, SEO, and long-term maintainability tradeoffs.
 </details>
 
 <details>
-<summary><b>Do you offer ongoing support?</b></summary>
+<summary><b>Can you build custom web applications, mobile apps, and APIs?</b></summary>
 <br/>
-Yes: updates, monitoring, security, improvements and technical assistance, with a scope agreed around your site and your team.
+Yes. Beyond marketing sites and e-commerce, I engineer custom web apps, cross-platform mobile applications, and backend services/APIs tailored to specific product workflows, user roles, data models, and external services.
+</details>
+
+<details>
+<summary><b>Do you set up integrations and process automations?</b></summary>
+<br/>
+Yes. I connect websites, apps, CRMs, payment flows, and internal tools via APIs, webhooks, and automated workflows to reduce manual copy-pasting, eliminate data bottlenecks, and keep systems in sync.
+</details>
+
+<details>
+<summary><b>Can you migrate an existing site, app, or system without disrupting operations?</b></summary>
+<br/>
+Yes. Migrations are planned around data integrity, URL mapping and 301 redirects, API/integration cutovers, staging environments, and pre-launch QA so search equity, active users, and core business workflows stay protected during the transition.
+</details>
+
+<details>
+<summary><b>How do you approach performance, scalability, and security?</b></summary>
+<br/>
+I prioritize clean, maintainable code, efficient database queries and caching, sane asset delivery, proper authentication/validation, and hardened server/application configurations so applications stay fast and resilient as traffic and data grow.
+</details>
+
+<details>
+<summary><b>How do you handle hosting, deployments, and server environments?</b></summary>
+<br/>
+I can work with your existing hosting or cloud setup, recommend an environment suited to your traffic and budget, and set up clean staging-to-production deployment workflows, backups, and environment configuration so releases are repeatable and low-risk.
+</details>
+
+<details>
+<summary><b>Do you offer ongoing maintenance and support?</b></summary>
+<br/>
+Yes. Ongoing support can cover core, framework, and dependency updates, uptime and security monitoring, bug fixes, performance tuning, and incremental feature work—structured around your site or app's criticality and release cadence.
+</details>
+
+<details>
+<summary><b>Can you work with an existing codebase or alongside our team?</b></summary>
+<br/>
+Yes. I regularly audit or untangle existing projects, resolve performance or integration bottlenecks, build specific modules, and collaborate directly with founders, product leads, designers, or in-house developers.
+</details>
+
+<details>
+<summary><b>How long does a typical project take?</b></summary>
+<br/>
+Timelines depend on scope, complexity, third-party dependencies, and how fast content, credentials, and feedback move. Focused builds, plugins, or integrations may take a couple of weeks, while multi-feature web/mobile apps or complex migrations take longer—with clear milestones defined upfront.
+</details>
+
+<details>
+<summary><b>Who owns the code, data, and accounts when the project is finished?</b></summary>
+<br/>
+Once paid according to the agreed terms, you own your custom code, content, database, and accounts—no hostage setups or hidden lock-in.
 </details>
 
 <div align="center">
