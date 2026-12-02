@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Bill 👋 Senior-led WordPress & Full-Stack Engineer</h1>
+<h1 align="center">Hi, I'm Willian 👋 Senior-led WordPress & Full-Stack Engineer</h1>
 
 <p align="center">
   I build websites, web apps, APIs and mobile apps that make an impact.<br/>
@@ -9,6 +9,11 @@
   <a href="https://digital.pro.br/services"><img src="https://img.shields.io/badge/Services-digital.pro.br-111827?style=for-the-badge&logo=wordpress&logoColor=white" height="25" alt="Services" /></a>
   <a href="https://digital.pro.br/portfolio"><img src="https://img.shields.io/badge/Portfolio-View_projects-2563EB?style=for-the-badge" height="25" alt="Portfolio" /></a>
   <a href="mailto:digitalprobr1@gmail.com"><img src="https://img.shields.io/badge/Email-Work_with_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="25" alt="Email" /></a>
+</p>
+
+<p align="center">
+<!--START_SECTION:stats-->
+<!--END_SECTION:stats-->
 </p>
 
 ---
@@ -24,8 +29,7 @@
 | **Mobile apps** | Android and cross-platform apps that share the API and design system of the web product |
 | **For agencies** | White-label technical partner: your client relationship stays yours |
 
-📂 **Delivered:** 7 WordPress sites · 6 web apps · 8 mobile apps · 3 plugins · 2 API projects · 1 commerce build
-👉 [See the full portfolio](https://digital.pro.br/portfolio)
+📂 [See the full portfolio](https://digital.pro.br/portfolio)
 
 ### 📱 Latest products
 
@@ -41,30 +45,19 @@
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress" />
   <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" alt="WooCommerce" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
 </p>
 
-### 📊 Coding activity
+### 📊 Languages I actually write
 
-<!--START_SECTION:waka-->
+<!--START_SECTION:langs-->
+<!--END_SECTION:langs-->
 
-```txt
-From: 14 September 2022 - To: 09 March 2025
+### 🔨 Recently active projects
 
-Total Time: 1,899 hrs 58 mins
-
-TypeScript       1,176 hrs 59 mins>>>>>>>>>>>>>>>----------   61.95 %
-JavaScript       445 hrs 54 mins >>>>>>-------------------   23.47 %
-HTML             156 hrs 24 mins >>-----------------------   08.23 %
-Bash             38 hrs 49 mins  >------------------------   02.04 %
-JSON             36 hrs 5 mins   -------------------------   01.90 %
-```
-
-<!--END_SECTION:waka-->
+<!--START_SECTION:repos-->
+<!--END_SECTION:repos-->
 
 ### 🤝 Let's connect
 
