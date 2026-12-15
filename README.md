@@ -19,6 +19,24 @@
 </p>
 
 <!--START_SECTION:stats-->
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">📦 Public repos</th>
+      <th align="center">🔒 Hidden repos</th>
+      <th align="center">⭐ Stars</th>
+      <th align="center">🕒 Last push</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><b>13</b></td>
+      <td align="center"><b>—</b></td>
+      <td align="center"><b>1</b></td>
+      <td align="center"><b>2026-10-15</b></td>
+    </tr>
+  </tbody>
+</table>
 <!--END_SECTION:stats-->
 
 </div>
