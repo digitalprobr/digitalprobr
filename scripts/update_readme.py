@@ -63,15 +63,47 @@ def fetch_languages(repos):
     return totals
 
 
-def render_stats(all_repos, own):
+def fetch_private_count():
+    """Number of private repositories, or None when the token cannot read /user."""
+    if not TOKEN:
+        return None
+    try:
+        me = api_get("/user")
+    except Exception as exc:  # the Actions GITHUB_TOKEN cannot read the account
+        print(f"warn: private repo count unavailable: {exc}", file=sys.stderr)
+        return None
+    if not isinstance(me, dict) or (me.get("login") or "").lower() != USER.lower():
+        print("warn: token does not belong to GH_USER; private count hidden", file=sys.stderr)
+        return None
+    value = me.get("total_private_repos")
+    return value if isinstance(value, int) else None
+
+
+def render_stats(own, private_count):
     stars = sum(r["stargazers_count"] for r in own)
     last = max((r["pushed_at"] for r in own), default=None)
     last_txt = last[:10] if last else "n/a"
-    return (
-        f"📦 **{len(own)}** public repositories · "
-        f"⭐ **{stars}** stars earned · "
-        f"🕒 last push **{last_txt}**"
-    )
+    hidden = str(private_count) if private_count is not None else "—"
+    return "\n".join([
+        '<table align="center">',
+        "  <thead>",
+        "    <tr>",
+        '      <th align="center">📦 Public repos</th>',
+        '      <th align="center">🔒 Hidden repos</th>',
+        '      <th align="center">⭐ Stars</th>',
+        '      <th align="center">🕒 Last push</th>',
+        "    </tr>",
+        "  </thead>",
+        "  <tbody>",
+        "    <tr>",
+        f'      <td align="center"><b>{len(own)}</b></td>',
+        f'      <td align="center"><b>{hidden}</b></td>',
+        f'      <td align="center"><b>{stars}</b></td>',
+        f'      <td align="center"><b>{last_txt}</b></td>',
+        "    </tr>",
+        "  </tbody>",
+        "</table>",
+    ])
 
 
 def render_langs(totals, top=6, width=25):
@@ -109,7 +141,7 @@ def replace_section(text, name, content):
     return pattern.sub(lambda m: f"{m.group(1)}\n{content}\n{m.group(3)}", text)
 
 
-def build(all_repos, languages):
+def build(all_repos, languages, private_count=None):
     own = [
         r for r in all_repos
         if not r["fork"] and not r["archived"]
@@ -117,7 +149,7 @@ def build(all_repos, languages):
     ]
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     return {
-        "stats": render_stats(all_repos, own),
+        "stats": render_stats(own, private_count),
         "langs": render_langs(languages) + f"\n<sub>Calculated from the code in my public repositories · updated {stamp}</sub>",
         "repos": render_repos(own),
     }, own
@@ -131,7 +163,7 @@ def main():
         and r["name"] != PROFILE_REPO and r["name"] not in EXCLUDE_REPOS
     ]
     languages = fetch_languages(own)
-    sections, _ = build(all_repos, languages)
+    sections, _ = build(all_repos, languages, fetch_private_count())
 
     with open(README, encoding="utf-8") as fh:
         text = fh.read()

@@ -23,7 +23,7 @@ jobs:
 
       - name: Regenerate README sections
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           GH_USER: digitalprobr
           # EXCLUDE_REPOS: "old-test,playground"
           # EXCLUDE_LANGS: "JSON"

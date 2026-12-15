@@ -16,14 +16,10 @@
   <a href="https://digital.pro.br/chat"><img src="https://img.shields.io/badge/Chat_with_us_now-7C5CFF?style=for-the-badge&logo=livechat&logoColor=white" height="30" alt="Chat with us now" /></a>
   <a href="https://digital.pro.br/services"><img src="https://img.shields.io/badge/Services-digital.pro.br-111827?style=for-the-badge&logo=wordpress&logoColor=white" height="30" alt="Services" /></a>
   <a href="https://digital.pro.br/portfolio"><img src="https://img.shields.io/badge/Portfolio-View_projects-2563EB?style=for-the-badge" height="30" alt="Portfolio" /></a>
-  <a href="mailto:digitalprobr1@gmail.com"><img src="https://img.shields.io/badge/Email-Work_with_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="30" alt="Email" /></a>
 </p>
 
-<p>
 <!--START_SECTION:stats-->
-📦 **13** public repositories · ⭐ **1** stars earned · 🕒 last push **2026-10-15**
 <!--END_SECTION:stats-->
-</p>
 
 </div>
 
