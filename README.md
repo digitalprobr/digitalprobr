@@ -4,12 +4,12 @@
 </a>
 
 <a href="https://digital.pro.br/services">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7C5CFF&center=true&vCenter=true&width=780&height=50&lines=Websites+that+turn+visitors+into+customers;Custom+WordPress+themes%2C+plugins+%26+headless+builds;WooCommerce+shops+built+for+catalogue+scale;TypeScript+%26+React+web+apps+and+SaaS+products;Documented+REST+APIs+%26+n8n%2FCRM%2FERP+automation;Android+%26+cross-platform+mobile+apps;Have+a+project+in+mind%3F+Let's+talk+%F0%9F%91%87" alt="Websites, WordPress, WooCommerce, web apps, APIs and mobile apps" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7C5CFF&center=true&vCenter=true&width=780&height=50&lines=Websites+that+turn+visitors+into+customers;Custom+WordPress+themes%2C+plugins+%26+headless+builds;WooCommerce+shops+built+for+catalogue+scale;TypeScript+%26+React+web+apps+and+SaaS+products;Documented+REST+APIs+%26+n8n%2FCRM%2FERP+automation;Android+%26+cross-platform+mobile+apps;AI+implementations+that+plug+into+your+product;Have+a+project+in+mind%3F+Let's+talk+%F0%9F%91%87" alt="Websites, WordPress, WooCommerce, web apps, APIs, AI implementations and mobile apps" />
 </a>
 
 <p>
-  I build websites, web apps, APIs and mobile apps that make an impact.<br/>
-  Founder of <a href="https://digital.pro.br"><b>Digital Pro</b></a>, a senior-led development agency.
+  I build websites, web apps, APIs, integrations and AI implementations that make an impact.<br/>
+  Founder of <a href="https://digital.pro.br"><b>Digital Pro Labs</b></a>, a senior-led software development agency building web apps, mobile apps, APIs, integrations, AI implementations and more.
 </p>
 
 <p>
@@ -45,14 +45,19 @@
 
 ## 🚀 What I do
 
-| | |
-|---|---|
-| 🧩 **WordPress** | Custom themes and plugins, headless/decoupled front ends, enterprise platforms, technical SEO and performance, migrations |
-| 🛒 **Commerce** | WooCommerce shops built for catalogue scale: product architecture, checkout, payments, shipping |
-| ⚛️ **Web apps** | TypeScript and React dashboards, internal tools and SaaS products |
-| 🔌 **APIs & integrations** | Documented REST APIs, plus WordPress ↔ n8n / CRM / ERP automation |
-| 📱 **Mobile apps** | Android and cross-platform apps that share the API and design system of the web product |
-| 🤝 **For agencies** | White-label technical partner: your client relationship stays yours |
+| Service | What it covers | Projects |
+|---|---|---|
+| 🤖 **AI implementations** | LLM-powered features, assistants, content generation and smart automation wired into your own app, data and workflows — from prototype to production | — |
+| 🛒 **WooCommerce & commerce** | Shops built to stay usable at catalogue scale: product architecture, checkout, payments, shipping and the integrations behind every order | 1 |
+| ⚛️ **Web applications** | TypeScript and React interfaces for dashboards, internal tools and SaaS products — the internal build that turns a manual process into a workflow | 6 |
+| 🔌 **APIs & integrations** | Documented REST APIs and the plumbing between WordPress, n8n, CRM and ERP systems, so data moves without anyone copying it by hand | 2 |
+| 📱 **Mobile apps** | Android and cross-platform builds that share the API and design system of your site, instead of becoming a separate product to maintain | 8 |
+| 🧩 **WordPress development** | Custom themes, plugins and integrations built around your business, not a template — plus headless/decoupled front ends when a separate application layer makes sense | 7 |
+| 🧱 **WordPress plugins** | Purpose-built plugins for functionality a marketplace product would overcomplicate — scoped, documented and maintained with the site | 3 |
+| 🎨 **WordPress web design** | Clear, accessible experiences that turn the right visitors into your next customers | — |
+| 🔎 **WordPress SEO** | Technical SEO, clean architecture and fast pages — a better foundation for your content | — |
+| 🏢 **Enterprise WordPress** | Secure, scalable platforms with the publishing workflows and integrations your team needs | — |
+| 🤝 **WordPress for agencies** | Senior technical partner for your next project: white-label delivery alongside your designers, strategists and account managers — your client relationship stays yours | — |
 
 <div align="center">
 
@@ -79,19 +84,22 @@
 
 ---
 
-## 📱 Some of Latest Products Delivered
+## 📱 Some of the Latest Products Delivered
 
 | Product | What it is |
 |---|---|
-| [**QRMax**](https://www.qrmax.co) | Dynamic QR code and lead-capture platform (plus QRMax Scanner companion app) |
 | [**Find My Device**](https://www.findmydevice.io) | Mobile GPS device locator app |
+| [**Blog FMD**](https://blog.findmydevice.io) | Wordpress Blog for Find My Device |
+| [**Dashboard FMD**](https://app.findmydevice.io) | FMD Dashboard made with Next.js & Supabase |
 | [**Suco Detox**](https://www.sucodetox.net.br) | Detox and functional juice recipes web platform and mobile app |
 | [**Custom Tshirt**](https://customtshirt.me) | Print-on-demand e-commerce storefront |
 | [**Snap-on Veneers**](https://snaponveneers.xyz) | Dental veneer pre-sell and content platform |
+| [**Snap On Blog**](https://blog.snaponveneers.xyz) | Wordpress Blog for Snap on Veneers |
 | **Virago Brasil** | Yamaha Virago parts catalog and service manual mobile app |
 | **Email Checker Pro** | Email verification utility mobile app |
 | **Hangman** | Multi-category word puzzle mobile game |
 | **Rain Sounds** | Layered ambient rain sleep sound mobile app |
+| **Home Decor AI** | AI-powered home decor recommendation mobile app |
 
 ---
 
@@ -109,6 +117,8 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
   <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress" />
   <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" alt="WooCommerce" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
@@ -123,13 +133,13 @@
 <details>
 <summary><b>How much does a project cost?</b></summary>
 <br/>
-Pricing depends on technical scope, custom architecture, third-party integrations, data or platform migrations, and timeline—whether you need a WordPress platform, custom plugin or theme, web application, mobile app, API, or workflow automation. Because templates and rigid packages rarely fit real operational requirements, I scope every project after a focused discovery call and provide a clear, itemized proposal before work begins.
+Pricing depends on technical scope, custom architecture, third-party integrations, data or platform migrations, and timeline—whether you need a WordPress platform, custom plugin or theme, web application, mobile app, API, AI implementation, or workflow automation. Because templates and rigid packages rarely fit real operational requirements, I scope every project after a focused discovery call and provide a clear, itemized proposal before work begins.
 </details>
 
 <details>
 <summary><b>What services do you offer beyond WordPress development?</b></summary>
 <br/>
-While custom WordPress themes, plugins, and platforms are a core specialty, I also build custom web applications, mobile apps, backend APIs, third-party system integrations, and automated workflows, alongside infrastructure setup and ongoing technical support. I help you choose the right stack based on real product requirements rather than forcing one tool onto every problem.
+While custom WordPress themes, plugins, and platforms are a core specialty, I also build custom web applications, mobile apps, backend APIs, third-party system integrations, AI implementations, and automated workflows, alongside infrastructure setup and ongoing technical support. I help you choose the right stack based on real product requirements rather than forcing one tool onto every problem.
 </details>
 
 <details>
@@ -148,6 +158,12 @@ Yes. Beyond marketing sites and e-commerce, I engineer custom web apps, cross-pl
 <summary><b>Do you set up integrations and process automations?</b></summary>
 <br/>
 Yes. I connect websites, apps, CRMs, payment flows, and internal tools via APIs, webhooks, and automated workflows to reduce manual copy-pasting, eliminate data bottlenecks, and keep systems in sync.
+</details>
+
+<details>
+<summary><b>Do you implement AI features into existing products?</b></summary>
+<br/>
+Yes. I add LLM-powered capabilities—assistants, search, content generation, classification, and smart automation—directly into your own app, data and workflows, wired through documented APIs and behind proper authentication and cost controls, so AI ships as part of the product instead of a side demo.
 </details>
 
 <details>
