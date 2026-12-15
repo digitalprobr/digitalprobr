@@ -6,7 +6,7 @@ on:
   workflow_dispatch:       # lets you run it manually from the Actions tab
   push:
     paths:
-      - "main.py"
+      - "scripts/update_readme.py"
 
 permissions:
   contents: write
@@ -27,7 +27,7 @@ jobs:
           GH_USER: digitalprobr
           # EXCLUDE_REPOS: "old-test,playground"
           # EXCLUDE_LANGS: "JSON"
-        run: python main.py
+        run: python scripts/update_readme.py
 
       - name: Commit changes
         run: |
