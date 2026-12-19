@@ -82,7 +82,15 @@ def fetch_private_count():
 def render_stats(own, private_count):
     stars = sum(r["stargazers_count"] for r in own)
     last = max((r["pushed_at"] for r in own), default=None)
-    last_txt = last[:10] if last else "n/a"
+    if last:
+        try:
+            last_txt = datetime.fromisoformat(last.replace("Z", "+00:00")).strftime(
+                "%Y-%m-%d %H:%M UTC"
+            )
+        except ValueError:  # unexpected format: keep date + hour from the raw string
+            last_txt = last[:16].replace("T", " ") + " UTC"
+    else:
+        last_txt = "n/a"
     hidden = str(private_count) if private_count is not None else "—"
     return "\n".join([
         '<table align="center">',

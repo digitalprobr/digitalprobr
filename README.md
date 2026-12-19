@@ -45,19 +45,19 @@
 
 ## 🚀 What I do
 
-| Service | What it covers | Projects |
-|---|---|---|
-| 🤖 **AI implementations** | LLM-powered features, assistants, content generation and smart automation wired into your own app, data and workflows — from prototype to production | — |
-| 🛒 **WooCommerce & commerce** | Shops built to stay usable at catalogue scale: product architecture, checkout, payments, shipping and the integrations behind every order | 1 |
-| ⚛️ **Web applications** | TypeScript and React interfaces for dashboards, internal tools and SaaS products — the internal build that turns a manual process into a workflow | 6 |
-| 🔌 **APIs & integrations** | Documented REST APIs and the plumbing between WordPress, n8n, CRM and ERP systems, so data moves without anyone copying it by hand | 2 |
-| 📱 **Mobile apps** | Android and cross-platform builds that share the API and design system of your site, instead of becoming a separate product to maintain | 8 |
-| 🧩 **WordPress development** | Custom themes, plugins and integrations built around your business, not a template — plus headless/decoupled front ends when a separate application layer makes sense | 7 |
-| 🧱 **WordPress plugins** | Purpose-built plugins for functionality a marketplace product would overcomplicate — scoped, documented and maintained with the site | 3 |
-| 🎨 **WordPress web design** | Clear, accessible experiences that turn the right visitors into your next customers | — |
-| 🔎 **WordPress SEO** | Technical SEO, clean architecture and fast pages — a better foundation for your content | — |
-| 🏢 **Enterprise WordPress** | Secure, scalable platforms with the publishing workflows and integrations your team needs | — |
-| 🤝 **WordPress for agencies** | Senior technical partner for your next project: white-label delivery alongside your designers, strategists and account managers — your client relationship stays yours | — |
+| Service | What it covers |
+|---|---|
+| 🤖 **AI implementations** | LLM-powered features, assistants, content generation and smart automation wired into your own app, data and workflows — from prototype to production |
+| 🛒 **WooCommerce & commerce** | Shops built to stay usable at catalogue scale: product architecture, checkout, payments, shipping and the integrations behind every order |
+| ⚛️ **Web applications** | TypeScript and React interfaces for dashboards, internal tools and SaaS products — the internal build that turns a manual process into a workflow |
+| 🔌 **APIs & integrations** | Documented REST APIs and the plumbing between WordPress, n8n, CRM and ERP systems, so data moves without anyone copying it by hand |
+| 📱 **Mobile apps** | Android and cross-platform builds that share the API and design system of your site, instead of becoming a separate product to maintain |
+| 🧩 **WordPress development** | Custom themes, plugins and integrations built around your business, not a template — plus headless/decoupled front ends when a separate application layer makes sense |
+| 🧱 **WordPress plugins** | Purpose-built plugins for functionality a marketplace product would overcomplicate — scoped, documented and maintained with the site |
+| 🎨 **WordPress web design** | Clear, accessible experiences that turn the right visitors into your next customers |
+| 🔎 **WordPress SEO** | Technical SEO, clean architecture and fast pages — a better foundation for your content |
+| 🏢 **Enterprise WordPress** | Secure, scalable platforms with the publishing workflows and integrations your team needs |
+| 🤝 **WordPress for agencies** | Senior technical partner for your next project: white-label delivery alongside your designers, strategists and account managers — your client relationship stays yours |
 
 <div align="center">
 
