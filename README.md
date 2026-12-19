@@ -25,7 +25,7 @@
       <th align="center">📦 Public repos</th>
       <th align="center">🔒 Hidden repos</th>
       <th align="center">⭐ Stars</th>
-      <th align="center">🕒 Last push</th>
+      <th align="center">🕒 Last commit</th>
     </tr>
   </thead>
   <tbody>
@@ -33,7 +33,7 @@
       <td align="center"><b>13</b></td>
       <td align="center"><b>105</b></td>
       <td align="center"><b>1</b></td>
-      <td align="center"><b>2026-10-15 19:57 UTC</b></td>
+      <td align="center"><b>2026-12-19 10:42 UTC</b></td>
     </tr>
   </tbody>
 </table>
