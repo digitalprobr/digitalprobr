@@ -33,7 +33,7 @@
       <td align="center"><b>13</b></td>
       <td align="center"><b>105</b></td>
       <td align="center"><b>1</b></td>
-      <td align="center"><b>2026-10-15</b></td>
+      <td align="center"><b>2026-10-15 19:57 UTC</b></td>
     </tr>
   </tbody>
 </table>
