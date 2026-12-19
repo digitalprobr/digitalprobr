@@ -79,20 +79,71 @@ def fetch_private_count():
     return value if isinstance(value, int) else None
 
 
+def fetch_private_repos():
+    """Private repos owned by the account, or [] when the token cannot read /user."""
+    if not TOKEN:
+        return []
+    repos, page = [], 1
+    while True:
+        try:
+            batch = api_get(
+                f"/user/repos?per_page=100&page={page}&affiliation=owner&visibility=private"
+            )
+        except Exception as exc:  # token without repo scope cannot list private repos
+            print(f"warn: private repos unavailable: {exc}", file=sys.stderr)
+            return []
+        if not isinstance(batch, list) or not batch:
+            return repos
+        repos.extend(batch)
+        if len(batch) < 100:
+            return repos
+        page += 1
+
+
+def fetch_private_last_commit(private_repos):
+    """Newest commit timestamp across private repos (commit search cannot see them)."""
+    latest = None
+    for r in private_repos:
+        try:
+            commits = api_get(
+                f"/repos/{USER}/{r['name']}/commits?per_page=1&author={USER}"
+            )
+            if not commits:  # commit email not linked to the account: use branch head
+                commits = api_get(f"/repos/{USER}/{r['name']}/commits?per_page=1")
+        except Exception as exc:  # one bad or empty repo must not break the run
+            print(f"warn: commits for {r['name']}: {exc}", file=sys.stderr)
+            continue
+        if not commits:
+            continue
+        login = (commits[0].get("author") or {}).get("login") or ""
+        if login.endswith("[bot]"):
+            continue
+        commit = commits[0].get("commit") or {}
+        date = (commit.get("author") or {}).get("date") or (commit.get("committer") or {}).get("date")
+        if date and (latest is None or date > latest):
+            latest = date
+    return latest
+
+
 def fetch_last_commit():
-    """ISO timestamp of the user's most recent authored commit, or None."""
-    try:
+    """ISO timestamp of the most recent commit (public + private), or None."""
+    candidates = []
+    try:  # public commits: search index is the only way to span all repos cheaply
         data = api_get(
             f"/search/commits?q=author:{USER}&sort=author-date&order=desc&per_page=1"
         )
-    except Exception as exc:  # rate limit or index unavailable: fall back to pushed_at
-        print(f"warn: last commit unavailable: {exc}", file=sys.stderr)
-        return None
-    items = data.get("items") if isinstance(data, dict) else None
-    if not items:
-        return None
-    commit = items[0].get("commit") or {}
-    return (commit.get("author") or {}).get("date") or (commit.get("committer") or {}).get("date")
+        items = data.get("items") if isinstance(data, dict) else None
+        if items:
+            commit = items[0].get("commit") or {}
+            date = (commit.get("author") or {}).get("date") or (commit.get("committer") or {}).get("date")
+            if date:
+                candidates.append(date)
+    except Exception as exc:  # rate limit or index unavailable: private part still runs
+        print(f"warn: public last commit unavailable: {exc}", file=sys.stderr)
+    private = fetch_private_last_commit(fetch_private_repos())
+    if private:
+        candidates.append(private)
+    return max(candidates) if candidates else None
 
 
 def fmt_utc(iso):
