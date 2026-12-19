@@ -79,18 +79,37 @@ def fetch_private_count():
     return value if isinstance(value, int) else None
 
 
-def render_stats(own, private_count):
+def fetch_last_commit():
+    """ISO timestamp of the user's most recent authored commit, or None."""
+    try:
+        data = api_get(
+            f"/search/commits?q=author:{USER}&sort=author-date&order=desc&per_page=1"
+        )
+    except Exception as exc:  # rate limit or index unavailable: fall back to pushed_at
+        print(f"warn: last commit unavailable: {exc}", file=sys.stderr)
+        return None
+    items = data.get("items") if isinstance(data, dict) else None
+    if not items:
+        return None
+    commit = items[0].get("commit") or {}
+    return (commit.get("author") or {}).get("date") or (commit.get("committer") or {}).get("date")
+
+
+def fmt_utc(iso):
+    if not iso:
+        return "n/a"
+    try:
+        return datetime.fromisoformat(iso.replace("Z", "+00:00")).strftime(
+            "%Y-%m-%d %H:%M UTC"
+        )
+    except ValueError:  # unexpected format: keep date + hour from the raw string
+        return iso[:16].replace("T", " ") + " UTC"
+
+
+def render_stats(own, private_count, last_commit=None):
     stars = sum(r["stargazers_count"] for r in own)
-    last = max((r["pushed_at"] for r in own), default=None)
-    if last:
-        try:
-            last_txt = datetime.fromisoformat(last.replace("Z", "+00:00")).strftime(
-                "%Y-%m-%d %H:%M UTC"
-            )
-        except ValueError:  # unexpected format: keep date + hour from the raw string
-            last_txt = last[:16].replace("T", " ") + " UTC"
-    else:
-        last_txt = "n/a"
+    # last commit authored by the account; fall back to the newest repo push
+    last_txt = fmt_utc(last_commit or max((r["pushed_at"] for r in own), default=None))
     hidden = str(private_count) if private_count is not None else "—"
     return "\n".join([
         '<table align="center">',
@@ -99,7 +118,7 @@ def render_stats(own, private_count):
         '      <th align="center">📦 Public repos</th>',
         '      <th align="center">🔒 Hidden repos</th>',
         '      <th align="center">⭐ Stars</th>',
-        '      <th align="center">🕒 Last push</th>',
+        '      <th align="center">🕒 Last commit</th>',
         "    </tr>",
         "  </thead>",
         "  <tbody>",
@@ -157,7 +176,7 @@ def build(all_repos, languages, private_count=None):
     ]
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     return {
-        "stats": render_stats(own, private_count),
+        "stats": render_stats(own, private_count, fetch_last_commit()),
         "langs": render_langs(languages) + f"\n<sub>Calculated from the code in my public repositories · updated {stamp}</sub>",
         "repos": render_repos(own),
     }, own
